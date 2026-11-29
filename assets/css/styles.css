@@ -734,7 +734,12 @@ blockquote.about__quote p {
 /* --------------------------- DESTINATIONS ------------------------------- */
 .dests { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
 @media (min-width: 620px) { .dests { gap: 1.2rem; } }
-@media (min-width: 1000px) { .dests { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1000px) { .dests { grid-template-columns: repeat(4, 1fr); } }
+.dests.is-collapsed .dest--extra { display: none; }
+.dests__more { display: flex; justify-content: center; margin-top: 1.6rem; }
+.dests__more[hidden] { display: none; }
+.dests__more .l, .dests__more [aria-expanded="true"] .m { display: none; }
+.dests__more [aria-expanded="true"] .l { display: inline; }
 
 .dest {
   position: relative; border-radius: var(--r-lg); overflow: hidden;
