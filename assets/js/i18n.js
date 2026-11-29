@@ -45,14 +45,15 @@
 
     /* ---- About ---- */
     'about.h2':      'Por qué los viajeros de la<br><em>Costa Norte</em> eligen a Junior',
-    'about.p1':      'Junior Martínez lleva años manejando esta costa: la ruta del aeropuerto a Sosúa, los kitesurfistas rumbo a Cabarete, las familias que suben a Playa Grande, las parejas que buscan los saltos de Damajagua. Sabe cuál carretera se inunda en octubre y cuál atajo te ahorra veinte minutos un domingo.',
+    'about.p1':      'Junior Martínez lleva 16 años en el transporte turístico manejando esta costa: la ruta del aeropuerto a Sosúa, los kitesurfistas rumbo a Cabarete, las familias que suben a Playa Grande, las parejas que buscan los saltos de Damajagua. Sabe cuál carretera se inunda en octubre y cuál atajo te ahorra veinte minutos un domingo.',
     'about.p2':      'Esto no es un call center. Cuando escribes al WhatsApp de esta página, le escribes a Junior. Él te confirma el precio antes de viajar, monitorea tu vuelo y responde si tus planes cambian a medianoche. Esa es toda la promesa: un chofer al que sí puedes contactar, un precio acordado por escrito y un carro limpio, fresco y cómodo esperándote.',
     'about.t1':      'Servicio privado únicamente — nunca compartes el vehículo con desconocidos',
     'about.t2':      'Monitoreo de vuelo: si aterrizas tarde, no pagas nada extra',
     'about.t3':      'Sillas para niños disponibles a pedido, sin costo',
     'about.t4':      'Efectivo en US$ o pesos, o pago con tarjeta coordinado por adelantado',
     'about.q':       '“Yo fui quien inició lo que es hoy nuestra compañía de taxi turístico.”',
-    'about.qby':     'Junior Martínez · Fundador',
+    'about.qby':     'Junior Martínez · 16 años en el transporte turístico',
+    'about.p3':      'Fue secretario general de la directiva de Taxi Sosúa-Cabarete durante cuatro años y sigue formando parte de ella. Su compañía está legalmente constituida conforme a las leyes del país, y por eso puede atender cruceros y viajes a Punta Cana o a cualquier punto de República Dominicana.',
     'about.cta':     'Escríbele a Junior',
     'about.cap':     'Junior Martínez · Sosúa, Puerto Plata',
     'about.s1':      'destinos a precio fijo',
