@@ -45,7 +45,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400..800;1,400..800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;display=swap">
 
-<link rel="stylesheet" href="/assets/css/styles.css?v=18">
+<link rel="stylesheet" href="/assets/css/styles.css?v=19">
 <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'&gt;&lt;rect width='32' height='32' rx='7' fill='%23040401'/&gt;&lt;path d='M9 21h14M9 21a2 2 0 1 0 4 0M19 21a2 2 0 1 0 4 0' stroke='%23FF3600' stroke-width='2' fill='none' stroke-linecap='round'/&gt;&lt;path d='M8 17l1.8-4.6A2 2 0 0 1 11.7 11h8.6a2 2 0 0 1 1.9 1.4L24 17z' fill='%23FF6060'/&gt;&lt;/svg&gt;">
 <style>
   /* Reviews block + hero rating — scoped to the home page. */
@@ -251,7 +251,7 @@
       <p class="section__sub" data-i18n="dest.sub">Precios fijos desde Sosúa, por vehículo, 1–6 pasajeros. El mismo precio en sentido contrario.</p>
     </header>
 
-    <div class="dests" data-stagger="">
+    <div class="dests" id="destsGrid" data-stagger>
 
       <article class="dest reveal">
         <div class="dest__media"><img src="/assets/images/pop-airport.jpg" alt="Puerto Plata International Airport arrivals" loading="lazy" onerror="this.closest('.dest__media').classList.add('is-empty');this.remove()"><span class="dest__code">POP</span></div>
@@ -263,7 +263,7 @@
         </div>
       </article>
 
-      <article class="dest reveal">
+      <article class="dest dest--extra reveal">
         <div class="dest__media"><img src="/assets/images/sosua.jpg" alt="Sosúa beach, Dominican Republic" loading="lazy" onerror="this.closest('.dest__media').classList.add('is-empty');this.remove()"><span class="dest__code">SOS</span></div>
         <div class="dest__body">
           <h3><a href="/es/taxi-sosua/" data-i18n="dest.2.h">Sosúa</a></h3>
@@ -293,7 +293,7 @@
         </div>
       </article>
 
-      <article class="dest reveal">
+      <article class="dest dest--extra reveal">
         <div class="dest__media"><img src="/assets/images/cofresi.jpg" alt="Cofresí beach and resort area" loading="lazy" onerror="this.closest('.dest__media').classList.add('is-empty');this.remove()"><span class="dest__code">COF</span></div>
         <div class="dest__body">
           <h3><a href="/es/taxi-cofresi-costambar/" data-i18n="dest.5.h">Cofresí y Costambar</a></h3>
@@ -313,7 +313,7 @@
         </div>
       </article>
 
-      <article class="dest reveal">
+      <article class="dest dest--extra reveal">
         <div class="dest__media"><img src="/assets/images/punta-rucia.jpg" alt="Cayo Arena sandbank off Punta Rucia" loading="lazy" onerror="this.closest('.dest__media').classList.add('is-empty');this.remove()"><span class="dest__code">PRC</span></div>
         <div class="dest__body">
           <h3><a href="/es/taxi-punta-rucia-cayo-arena/" data-i18n="dest.8.h">Punta Rucia</a></h3>
@@ -323,7 +323,7 @@
         </div>
       </article>
 
-      <article class="dest reveal">
+      <article class="dest dest--extra reveal">
         <div class="dest__media"><img src="/assets/images/santiago.jpg" alt="Monument to the Heroes in Santiago de los Caballeros" loading="lazy" onerror="this.closest('.dest__media').classList.add('is-empty');this.remove()"><span class="dest__code">STI</span></div>
         <div class="dest__body">
           <h3><a href="/es/taxi-santiago/" data-i18n="dest.9.h">Santiago</a></h3>
@@ -333,6 +333,12 @@
         </div>
       </article>
 
+    </div>
+
+    <div class="dests__more" id="destsMore" hidden>
+      <button type="button" class="btn btn--brand" aria-expanded="false" aria-controls="destsGrid">
+        <span class="m" data-i18n="dest.more">Ver más destinos</span><span class="l" data-i18n="dest.less">Ver menos</span>
+      </button>
     </div>
 
     <header class="section__head reveal" style="margin-top:clamp(2.5rem,6vw,4rem)">
@@ -892,8 +898,8 @@
 }
 </script>
 
-<script src="/assets/js/i18n.js?v=18" defer=""></script>
-<script src="/assets/js/main.js?v=18" defer=""></script>
+<script src="/assets/js/i18n.js?v=19" defer=""></script>
+<script src="/assets/js/main.js?v=19" defer=""></script>
 
 
 </body></html>
