@@ -122,7 +122,7 @@
     'why.7.p': 'La salida de las 5am y la llegada de la 1am son normales aquí. Escribe a cualquier hora y recibe una respuesta real.',
 
     /* ---- Destinations ---- */
-    'dest.h2':      'A dónde va <em>de verdad</em><br>la Costa Norte',
+    'dest.h2':      'Traslados a precio fijo<br><em>desde Sosúa</em>',
     'dest.sub':     'Precios fijos desde Sosúa, por vehículo, 1–6 pasajeros. El mismo precio en sentido contrario.',
     'dest.1.h': 'Aeropuerto Puerto Plata', 'dest.1.p': 'Gregorio Luperón Internacional. Recibimiento en llegadas, monitoreo de vuelo y equipaje atendido.', 'dest.1.a': 'Reservar traslado POP',
     'dest.2.h': 'Sosúa',             'dest.2.p': 'Bahía de Sosúa, Playa Alicia, la calle Pedro Clisante y todos los residenciales del pueblo.', 'dest.2.a': 'Reservar en Sosúa',
@@ -134,7 +134,7 @@
     'dest.9.h': 'Santiago',          'dest.9.p': 'La ciudad y el Aeropuerto Internacional del Cibao, por la carretera de montaña de La Cumbre.', 'dest.9.a': 'Reservar Santiago',
     'dest.more': 'Ver más destinos', 'dest.less': 'Ver menos',
     /* ---- More destinations ---- */
-    'more.h2': 'Más lugares a los que va Junior',
+    'more.h2': 'Los lugares más visitados',
     'more.sub': 'Cada uno tiene su propia página con el precio fijo y un botón de WhatsApp.',
     'more.1.h': '27 Cascadas de Damajagua', 'more.1.p': 'Sube, salta y deslízate por pozas naturales. Junior te lleva a la entrada y de vuelta.', 'more.1.r': 'Fijo <b>US$100</b> · ≈ 45 min', 'more.1.a': 'Ver ruta y precio',
     'more.2.h': 'Playa Dorada', 'more.2.p': 'Zona de resorts al este de Puerto Plata, con hoteles todo incluido y campo de golf.', 'more.2.r': 'Fijo <b>US$30</b> · ≈ 25 min', 'more.2.a': 'Ver ruta y precio',
