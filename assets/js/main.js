@@ -520,3 +520,18 @@
     boot();
   }
 })();
+
+/* Destinations: show 4, expand the rest on demand (content stays in the HTML without JS) */
+(function () {
+  function init() {
+    var g = document.getElementById('destsGrid'), w = document.getElementById('destsMore');
+    if (!g || !w) return;
+    var b = w.querySelector('button');
+    g.classList.add('is-collapsed'); w.hidden = false;
+    b.addEventListener('click', function () {
+      var open = g.classList.toggle('is-collapsed') === false;
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
