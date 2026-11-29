@@ -51,6 +51,8 @@
     'about.t2':      'Monitoreo de vuelo: si aterrizas tarde, no pagas nada extra',
     'about.t3':      'Sillas para niños disponibles a pedido, sin costo',
     'about.t4':      'Efectivo en US$ o pesos, o pago con tarjeta coordinado por adelantado',
+    'about.q':       '“Yo fui quien inició lo que es hoy nuestra compañía de taxi turístico.”',
+    'about.qby':     'Junior Martínez · Fundador',
     'about.cta':     'Escríbele a Junior',
     'about.cap':     'Junior Martínez · Sosúa, Puerto Plata',
     'about.s1':      'destinos a precio fijo',
