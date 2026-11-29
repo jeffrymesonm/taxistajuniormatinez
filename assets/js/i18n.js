@@ -132,6 +132,7 @@
     'dest.6.h': 'Río San Juan',      'dest.6.p': 'La Laguna Gri-Grí, Playa Caletón y el extremo tranquilo de la costa. Playa Grande es la misma ruta.', 'dest.6.a': 'Reservar Río San Juan',
     'dest.8.h': 'Punta Rucia',       'dest.8.p': 'El punto de salida hacia Cayo Arena, el banco de arena en medio del arrecife. Un día completo.', 'dest.8.a': 'Reservar Punta Rucia',
     'dest.9.h': 'Santiago',          'dest.9.p': 'La ciudad y el Aeropuerto Internacional del Cibao, por la carretera de montaña de La Cumbre.', 'dest.9.a': 'Reservar Santiago',
+    'dest.more': 'Ver más destinos', 'dest.less': 'Ver menos',
     /* ---- More destinations ---- */
     'more.h2': 'Más lugares a los que va Junior',
     'more.sub': 'Cada uno tiene su propia página con el precio fijo y un botón de WhatsApp.',
