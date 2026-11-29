@@ -132,6 +132,15 @@
     'dest.6.h': 'Río San Juan',      'dest.6.p': 'La Laguna Gri-Grí, Playa Caletón y el extremo tranquilo de la costa. Playa Grande es la misma ruta.', 'dest.6.a': 'Reservar Río San Juan',
     'dest.8.h': 'Punta Rucia',       'dest.8.p': 'El punto de salida hacia Cayo Arena, el banco de arena en medio del arrecife. Un día completo.', 'dest.8.a': 'Reservar Punta Rucia',
     'dest.9.h': 'Santiago',          'dest.9.p': 'La ciudad y el Aeropuerto Internacional del Cibao, por la carretera de montaña de La Cumbre.', 'dest.9.a': 'Reservar Santiago',
+    /* ---- More destinations ---- */
+    'more.h2': 'Más lugares a los que va Junior',
+    'more.sub': 'Cada uno tiene su propia página con el precio fijo y un botón de WhatsApp.',
+    'more.1.h': '27 Cascadas de Damajagua', 'more.1.p': 'Sube, salta y deslízate por pozas naturales. Junior te lleva a la entrada y de vuelta.', 'more.1.r': 'Fijo <b>US$100</b> · ≈ 45 min', 'more.1.a': 'Ver ruta y precio',
+    'more.2.h': 'Playa Dorada', 'more.2.p': 'Zona de resorts al este de Puerto Plata, con hoteles todo incluido y campo de golf.', 'more.2.r': 'Fijo <b>US$30</b> · ≈ 25 min', 'more.2.a': 'Ver ruta y precio',
+    'more.3.h': 'Playa Grande', 'more.3.p': 'Una playa amplia y abierta con oleaje fuerte, en la misma carretera de Río San Juan.', 'more.3.r': 'Fijo <b>US$100</b> · ≈ 1 h 15', 'more.3.a': 'Ver ruta y precio',
+    'more.4.h': 'Samaná y Las Terrenas', 'more.4.p': 'Playas y, en temporada, avistamiento de ballenas. El Aeropuerto El Catey (AZS) cuesta US$150.', 'more.4.r': 'Fijo <b>US$180</b> · ≈ 3 h', 'more.4.a': 'Ver ruta y precio',
+    'more.5.h': 'Santo Domingo y Aeropuerto SDQ', 'more.5.p': 'La capital y el Aeropuerto Las Américas (SDQ), una ruta a través del país.', 'more.5.r': 'Fijo <b>US$200</b> · ≈ 4 h', 'more.5.a': 'Ver ruta y precio',
+    'more.6.h': 'Punta Cana', 'more.6.p': 'Una ruta a través del país hasta el otro extremo de la isla, planificada con tiempo.', 'more.6.r': 'Fijo <b>US$400</b> · ≈ 6 h', 'more.6.a': 'Ver ruta y precio',
 
     /* ---- Reviews ---- */
     'rev.h2':      'Lo que dicen los pasajeros<br>tras el <em>primer viaje</em>',
