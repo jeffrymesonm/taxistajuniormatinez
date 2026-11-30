@@ -69,6 +69,11 @@
   .post__cta p { color: rgba(255,255,255,.72); margin-bottom:1.4rem; }
   .post__divider { border:none; border-top:1px solid var(--line); margin: 2.8rem 0; }
   .post__back { display:inline-flex; align-items:center; gap:.4rem; font-weight:600; color: var(--ink); }
+  .post table { border-collapse: collapse; width:100%; margin: 0 0 1.4rem; font-size:1rem; }
+  .post th, .post td { text-align:left; padding:.7rem .8rem; border-bottom:1px solid var(--line); }
+  .post th { font-family: var(--label); font-size:.8rem; letter-spacing:.04em; text-transform:uppercase; color: var(--muted); }
+  .post td:nth-child(2) { font-weight:700; color: var(--brand-dark); white-space:nowrap; }
+  .post__tablewrap { overflow-x:auto; }
 </style>
 </head>
 <body>
@@ -117,7 +122,7 @@
   <p class="post__eyebrow"><a href="/es/">Inicio</a> · Taxi privado</p>
 
   <h1>Taxi en Sosúa: precio fijo, sin esperar una app que no llega</h1>
-  <p class="post__meta">Por el equipo de Junior Martinez Transfer · Actualizado septiembre 2026</p>
+  <p class="post__meta">Por el equipo de Junior Martinez Transfer · Actualizado noviembre de 2026</p>
 
   <figure class="post__hero">
     <img src="/assets/images/sosua.jpg" alt="Playa de Sosúa con aguas turquesas, República Dominicana" width="800" height="500">
@@ -133,6 +138,20 @@
 
   <h2>Cuánto cuesta un taxi en Sosúa</h2>
   <p>El precio depende de la zona, no de cuántas personas viajen: un mismo trayecto cuesta lo mismo para 1 pasajero que para 6. Moverte dentro de Sosúa (El Batey, Los Charamicos, Playa Alicia) empieza desde <strong>US$7</strong>. Ir a zonas cercanas como Cabarete o Puerto Plata tiene un precio fijo distinto, que Junior te confirma por WhatsApp antes de reservar.</p>
+
+  <h2>Precios del taxi desde Sosúa a cada destino</h2>
+  <p>Estos son los precios fijos que cobra Junior saliendo de Sosúa. Cada destino tiene su propia página con la ruta, el tiempo de viaje y las preguntas más frecuentes.</p>
+  <div class="post__tablewrap">
+  <table>
+    <thead><tr><th>Destino desde Sosúa</th><th>Precio por vehículo</th><th>Tiempo</th></tr></thead>
+    <tbody><tr><td>Dentro de Sosúa (El Batey, Los Charamicos, Playa Alicia)</td><td>desde US$7</td><td>≈5 min</td></tr><tr><td><a href="/es/taxi-cabarete/">Cabarete</a></td><td>US$15</td><td>≈15 min</td></tr><tr><td><a href="/es/aeropuerto-puerto-plata-sosua/">Aeropuerto de Puerto Plata (POP)</a></td><td>US$30</td><td>≈15 min</td></tr><tr><td><a href="/es/taxi-gaspar-hernandez/">Gaspar Hernández</a></td><td>US$30</td><td>≈30 min</td></tr><tr><td><a href="/es/taxi-playa-dorada/">Playa Dorada</a></td><td>US$30</td><td>≈25 min</td></tr><tr><td><a href="/es/taxi-puerto-plata/">Puerto Plata (ciudad)</a></td><td>US$35</td><td>≈30 min</td></tr><tr><td><a href="/es/taxi-cofresi-costambar/">Cofresí y Costambar</a></td><td>US$50</td><td>≈40 min</td></tr><tr><td><a href="/es/taxi-cabrera/">Cabrera</a></td><td>US$100</td><td>≈1 h 30</td></tr><tr><td><a href="/es/taxi-damajagua/">Damajagua (27 Charcos)</a></td><td>US$100</td><td>≈45 min</td></tr><tr><td><a href="/es/taxi-luperon/">Luperón</a></td><td>US$100</td><td>≈1 h 10</td></tr><tr><td><a href="/es/taxi-playa-grande/">Playa Grande</a></td><td>US$100</td><td>≈1 h 15</td></tr><tr><td><a href="/es/taxi-rio-san-juan/">Río San Juan</a></td><td>US$100</td><td>≈1 h 15</td></tr><tr><td><a href="/es/taxi-santiago/">Santiago y aeropuerto STI</a></td><td>US$100</td><td>≈1 h 30</td></tr><tr><td><a href="/es/taxi-la-isabela/">La Isabela</a></td><td>US$130</td><td>≈1 h 20</td></tr><tr><td><a href="/es/taxi-montecristi/">Montecristi</a></td><td>US$180</td><td>≈2 h 30</td></tr><tr><td><a href="/es/taxi-samana-las-terrenas/">Samaná y Las Terrenas</a></td><td>US$180</td><td>≈3 h</td></tr><tr><td><a href="/es/taxi-dajabon/">Dajabón</a></td><td>US$200</td><td>≈3 h</td></tr><tr><td><a href="/es/taxi-punta-rucia-cayo-arena/">Punta Rucia y Cayo Arena</a></td><td>US$200</td><td>≈2 h</td></tr><tr><td><a href="/es/taxi-santo-domingo/">Santo Domingo y aeropuerto SDQ</a></td><td>US$200</td><td>≈4 h</td></tr><tr><td><a href="/es/taxi-la-romana/">La Romana</a></td><td>US$300</td><td>≈5 h</td></tr><tr><td><a href="/es/taxi-punta-cana/">Punta Cana</a></td><td>US$400</td><td>≈6 h</td></tr><tr><td><a href="/es/crucero-puerto-plata-playa-sosua/">Desde el puerto de cruceros (Amber Cove / Taino Bay)</a></td><td>A consultar</td><td>≈30–40 min</td></tr></tbody>
+  </table>
+  </div>
+  <p class="post__note">Precios en dólares, por vehículo de 1 a 6 pasajeros, iguales de día o de noche y en ambas direcciones. Los tiempos son aproximados y dependen del tráfico. Junior te confirma el precio exacto por WhatsApp antes del viaje. Guía completa: <a href="/es/blog/precio-taxi-aeropuerto-puerto-plata-sosua/">precio real del taxi del aeropuerto POP a Sosúa</a>.</p>
+
+  <h2>Dónde te recoge Junior en Sosúa</h2>
+  <p>En cualquier punto del pueblo: El Batey y la calle Pedro Clisante, Los Charamicos, Playa Sosúa y Playa Alicia, además de los hoteles, condominios y villas de la zona. Los trayectos cortos a Playa Laguna o Casa Linda cuestan unos US$10. El Aeropuerto Internacional de Puerto Plata (POP) queda a solo 15 minutos, así que el <a href="/es/aeropuerto-puerto-plata-sosua/">traslado del aeropuerto a Sosúa</a> cuesta US$30 fijos por vehículo, con cartel con tu nombre en llegadas.</p>
+  <p>¿Llegas en crucero? Junior también recoge en las terminales de Amber Cove y Taino Bay y tiene <a href="/es/crucero-puerto-plata-playa-sosua/">un plan de día de playa en Sosúa para cruceristas</a> que te devuelve al barco a tiempo.</p>
 
   <h2>Cómo reservar en menos de un minuto</h2>
   <ol>
@@ -151,6 +170,10 @@
   <p>Sí. El precio se acuerda antes del viaje y no cambia por tráfico, hora del día o número de paradas dentro de la misma ruta.</p>
   <p><strong>¿Aceptan pesos dominicanos?</strong></p>
   <p>Sí, se acepta efectivo en dólares (US$) y en pesos dominicanos (RD$).</p>
+  <p><strong>¿Cuánto cuesta un taxi de Sosúa al aeropuerto de Puerto Plata?</strong></p>
+  <p>US$30 por vehículo de 1 a 6 pasajeros, unos 15 minutos. El mismo precio aplica del aeropuerto a Sosúa.</p>
+  <p><strong>¿Cobran más de noche?</strong></p>
+  <p>No. El servicio funciona 24 horas y el precio es el mismo de día o de noche.</p>
 
   <div class="post__cta">
     <h3>¿Necesitas un taxi ahora mismo?</h3>
@@ -256,17 +279,42 @@
     {
       "@type": "Question",
       "name": "¿Cómo pido un taxi en Sosúa?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Escríbele a Junior por WhatsApp con tu ubicación y destino. Te responde con el precio fijo y coordina la hora de recogida." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Escríbele a Junior por WhatsApp con tu ubicación y destino. Te responde con el precio fijo y coordina la hora de recogida."
+      }
     },
     {
       "@type": "Question",
       "name": "¿El precio es fijo aunque haya tráfico?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sí. El precio se acuerda antes del viaje y no cambia por tráfico, hora del día o número de paradas dentro de la misma ruta." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El precio se acuerda antes del viaje y no cambia por tráfico, hora del día o número de paradas dentro de la misma ruta."
+      }
     },
     {
       "@type": "Question",
       "name": "¿Aceptan pesos dominicanos?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sí, se acepta efectivo en dólares (US$) y en pesos dominicanos (RD$)." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, se acepta efectivo en dólares (US$) y en pesos dominicanos (RD$)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto cuesta un taxi de Sosúa al aeropuerto de Puerto Plata?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "US$30 por vehículo de 1 a 6 pasajeros, unos 15 minutos. El mismo precio aplica del aeropuerto a Sosúa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cobran más de noche?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El servicio funciona 24 horas y el precio es el mismo de día o de noche."
+      }
     }
   ]
 }
