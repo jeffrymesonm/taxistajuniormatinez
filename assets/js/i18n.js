@@ -302,8 +302,8 @@
   };
 
   var META_ES = {
-    title: 'Taxi Sosúa y Traslados Aeropuerto Puerto Plata (POP) 24/7',
-    desc:  'Taxi privado en Sosúa y traslados al aeropuerto de Puerto Plata (POP). Precios fijos, choferes con licencia, vehículos con A/A. Reserva por WhatsApp 24/7.'
+    title: 'Taxi en Sosúa y traslado aeropuerto Puerto Plata desde US$30 · 24/7',
+    desc:  'Taxi privado con Junior, 16 años en la Costa Norte. Precio fijo por vehículo: aeropuerto POP a Sosúa US$30, Cabarete US$15. 5,0★ en Google. Reserva por WhatsApp 24/7.'
   };
   var META_EN = {
     title: document.title,
@@ -366,7 +366,7 @@
     document.documentElement.lang = current;
     // Only the two home pages take their <title>/description from here; every other
     // page (blog, route pages) keeps the ones written in its own HTML.
-    if (/^\/(es\/?)?(index\.html)?$/.test(location.pathname)) {
+    if (!LANG_LOCKED && /^\/(index\.html)?$/.test(location.pathname)) {
       var meta = current === 'es' ? META_ES : META_EN;
       document.title = meta.title;
       var md = document.querySelector('meta[name="description"]');
@@ -385,7 +385,24 @@
 
   var LANG_LOCKED = false;
 
+  function linkifyLangButtons() {
+    Array.prototype.slice.call(document.querySelectorAll('button[data-lang-btn][onclick]')).forEach(function (b) {
+      var m = (b.getAttribute('onclick') || '').match(/location\.href\s*=\s*'([^']+)'/);
+      if (!m) return;
+      var code = b.getAttribute('data-lang-btn');
+      var a = document.createElement('a');
+      a.href = m[1];
+      a.setAttribute('data-lang-btn', code);
+      a.setAttribute('hreflang', code);
+      a.setAttribute('lang', code);
+      if (b.className) a.className = b.className;
+      a.textContent = b.textContent;
+      b.parentNode.replaceChild(a, b);
+    });
+  }
+
   function init() {
+    linkifyLangButtons();
     var saved = null;
     try { saved = localStorage.getItem('jmt-lang'); } catch (e) { /* ignore */ }
     // No saved choice: offer Spanish to Spanish-speaking browsers, English to everyone else.
