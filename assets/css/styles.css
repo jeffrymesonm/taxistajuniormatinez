@@ -343,17 +343,18 @@ p + p { margin-top: 1rem; }
   background: rgba(20,10,6,.07);
   transition: background-color var(--t-panel) ease;
 }
-.lang button {
+.lang button, .lang a {
   border: 0; background: transparent; cursor: pointer; color: var(--muted);
   font-family: var(--label); font-size: .68rem; font-weight: 500; letter-spacing: .08em;
   padding: .34rem .55rem; border-radius: 999px;
   transition: background-color var(--t-hover) ease, color var(--t-hover) ease,
               transform var(--t-press) var(--ease-out);
 }
-.lang button:active { transform: scale(.94); }
-.lang button.is-on { background: #fff; color: var(--ink-soft); box-shadow: var(--sh-1); }
+.lang a { display: inline-block; line-height: normal; text-decoration: none; }
+.lang button:active, .lang a:active { transform: scale(.94); }
+.lang button.is-on, .lang a.is-on { background: #fff; color: var(--ink-soft); box-shadow: var(--sh-1); }
 @media (hover: hover) and (pointer: fine) {
-  .lang button:not(.is-on):hover { color: var(--ink); }
+  .lang button:not(.is-on):hover, .lang a:not(.is-on):hover { color: var(--ink); }
 }
 
 .burger {
@@ -412,7 +413,7 @@ p + p { margin-top: 1rem; }
   .brand__text strong { font-size: .95rem; white-space: nowrap; }
   .brand__text span { display: none; }          /* tagline repeats the H1's job */
   .site-head__cta { gap: .4rem; }
-  .lang button { padding: .3rem .45rem; font-size: .64rem; }
+  .lang button, .lang a { padding: .3rem .45rem; font-size: .64rem; }
 }
 @media (max-width: 479px) {
   .brand__text { display: none; }               /* the mark alone reads as the brand */
