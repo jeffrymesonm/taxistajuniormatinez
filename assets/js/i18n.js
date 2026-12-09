@@ -390,8 +390,14 @@
       var m = (b.getAttribute('onclick') || '').match(/location\.href\s*=\s*'([^']+)'/);
       if (!m) return;
       var code = b.getAttribute('data-lang-btn');
+      // The page's own <link rel="alternate" hreflang> is the source of truth for
+      // its translation; many onclick targets were copied from a template and
+      // point at the wrong page. Fall back to onclick only when no alternate exists.
+      var alt = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+      var href = m[1];
+      if (alt) { try { href = new URL(alt.href).pathname; } catch (e) { /* keep onclick */ } }
       var a = document.createElement('a');
-      a.href = m[1];
+      a.href = href;
       a.setAttribute('data-lang-btn', code);
       a.setAttribute('hreflang', code);
       a.setAttribute('lang', code);
