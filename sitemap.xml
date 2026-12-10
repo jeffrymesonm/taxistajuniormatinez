@@ -14,13 +14,13 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/blog/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/blog/que-hacer-en-sosua/</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/blog/precio-taxi-aeropuerto-puerto-plata-sosua/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -80,25 +80,25 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/blog/guia-aeropuerto-puerto-plata-a-tu-hotel/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/blog/excursion-buggy-atv-sosua-cabarete-precio/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/blog/traslados-playa-dorada-cofresi-costambar-rio-san-juan/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/blog/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/blog/taxi-prices-sosua-puerto-plata-cabarete/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -449,5 +449,41 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/things-to-do-in-sosua/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/puerto-plata-airport-taxi-price-sosua/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/puerto-plata-airport-to-your-hotel-guide/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/transfers-playa-dorada-cofresi-costambar-rio-san-juan/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/buggy-atv-tour-sosua-cabarete-price/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/blog/precios-taxi-sosua-puerto-plata-cabarete/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
