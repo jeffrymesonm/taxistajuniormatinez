@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://juniortransfertour.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,25 +44,25 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/puerto-plata-airport-to-sosua/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/aeropuerto-puerto-plata-sosua/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/sosua-to-cabarete-taxi/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/taxi-cabarete/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -134,49 +134,49 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/taxi-cofresi-costambar/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/taxi-damajagua/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/taxi-puerto-plata/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/es/taxi-rio-san-juan/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/sosua-to-cofresi-costambar-taxi/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/sosua-to-damajagua-taxi/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/sosua-to-puerto-plata-taxi/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://juniortransfertour.com/sosua-to-rio-san-juan-taxi/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -485,5 +485,59 @@
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juniortransfertour.com/contact/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juniortransfertour.com/contact/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/reviews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/resenas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juniortransfertour.com/reviews/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/resenas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/resenas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juniortransfertour.com/reviews/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/terms-privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/terms-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/terminos-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juniortransfertour.com/terms-privacy/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/terminos-privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/terms-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/terminos-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juniortransfertour.com/terms-privacy/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
