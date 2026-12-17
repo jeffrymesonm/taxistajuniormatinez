@@ -7,7 +7,7 @@
        data-i18n-html="key" (allows inline <em>, <br>).
      · Switching to Spanish swaps those nodes; switching back restores the
        original English captured on first load. Nothing is lost.
-     · Choice persists in localStorage and updates <html lang>.
+     · Each URL keeps its authored language; the switcher links to the hreflang alternate.
      · main.js reads I18N.t() for strings it generates at runtime.
    ========================================================================== */
 (function () {
@@ -301,15 +301,6 @@
       '¡Hola Junior! Necesito un traslado a Santiago. Fecha y hora: '
   };
 
-  var META_ES = {
-    title: 'Taxi en Sosúa y traslado aeropuerto Puerto Plata desde US$30 · 24/7',
-    desc:  'Taxi privado con Junior, 16 años en la Costa Norte. Precio fijo por vehículo: aeropuerto POP a Sosúa US$30, Cabarete US$15. 5,0★ en Google. Reserva por WhatsApp 24/7.'
-  };
-  var META_EN = {
-    title: document.title,
-    desc:  (document.querySelector('meta[name="description"]') || {}).content || ''
-  };
-
   var EN = {};                 // captured on first apply, so ES → EN restores exactly
   var captured = false;
   var current = 'en';
@@ -364,19 +355,11 @@
     });
 
     document.documentElement.lang = current;
-    // Only the two home pages take their <title>/description from here; every other
-    // page (blog, route pages) keeps the ones written in its own HTML.
-    if (!LANG_LOCKED && /^\/(index\.html)?$/.test(location.pathname)) {
-      var meta = current === 'es' ? META_ES : META_EN;
-      document.title = meta.title;
-      var md = document.querySelector('meta[name="description"]');
-      if (md) md.content = meta.desc;
-    }
-
     Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]')).forEach(function (b) {
       var on = b.getAttribute('data-lang-btn') === current;
       b.classList.toggle('is-on', on);
-      b.setAttribute('aria-pressed', String(on));
+      if (b.tagName === 'A') { b.removeAttribute('aria-pressed'); if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }
+      else b.setAttribute('aria-pressed', String(on));
     });
 
     if (!LANG_LOCKED) { try { localStorage.setItem('jmt-lang', current); } catch (e) { /* private mode */ } }
@@ -385,17 +368,17 @@
 
   var LANG_LOCKED = false;
 
+  /* Each language lives at its own URL (/ … and /es/ …). The switcher is a real
+     link to the page's hreflang alternate, so search engines can follow it and
+     a URL never changes language on its own. */
   function linkifyLangButtons() {
-    Array.prototype.slice.call(document.querySelectorAll('button[data-lang-btn][onclick]')).forEach(function (b) {
-      var m = (b.getAttribute('onclick') || '').match(/location\.href\s*=\s*'([^']+)'/);
-      if (!m) return;
+    Array.prototype.slice.call(document.querySelectorAll('button[data-lang-btn]')).forEach(function (b) {
       var code = b.getAttribute('data-lang-btn');
-      // The page's own <link rel="alternate" hreflang> is the source of truth for
-      // its translation; many onclick targets were copied from a template and
-      // point at the wrong page. Fall back to onclick only when no alternate exists.
+      var m = (b.getAttribute('onclick') || '').match(/location\.href\s*=\s*'([^']+)'/);
       var alt = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
-      var href = m[1];
+      var href = m ? m[1] : null;
       if (alt) { try { href = new URL(alt.href).pathname; } catch (e) { /* keep onclick */ } }
+      if (!href) return;
       var a = document.createElement('a');
       a.href = href;
       a.setAttribute('data-lang-btn', code);
@@ -407,23 +390,44 @@
     });
   }
 
+  /* Spanish-speaking browser on an English page (or the reverse): offer the
+     other version once, as a dismissible link. Never translate in place. */
+  function offerOtherLanguage(authored) {
+    var want = (navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+    if (want === authored) return;
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
+    if (!alt) return;
+    try { if (localStorage.getItem('jmt-lang-bar') === '1') return; } catch (e) { /* ignore */ }
+    var bar = document.createElement('div');
+    bar.className = 'lang-bar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', want === 'es' ? 'Idioma' : 'Language');
+    var a = document.createElement('a');
+    a.href = new URL(alt.href).pathname;
+    a.setAttribute('hreflang', want);
+    a.setAttribute('lang', want);
+    a.textContent = want === 'es' ? 'Ver esta página en español' : 'View this page in English';
+    var x = document.createElement('button');
+    x.type = 'button';
+    x.setAttribute('aria-label', want === 'es' ? 'Cerrar' : 'Close');
+    x.textContent = '×';
+    x.addEventListener('click', function () {
+      try { localStorage.setItem('jmt-lang-bar', '1'); } catch (e) { /* ignore */ }
+      bar.parentNode.removeChild(bar);
+    });
+    bar.appendChild(a); bar.appendChild(x);
+    document.body.appendChild(bar);
+  }
+
   function init() {
     linkifyLangButtons();
-    var saved = null;
-    try { saved = localStorage.getItem('jmt-lang'); } catch (e) { /* ignore */ }
-    // No saved choice: offer Spanish to Spanish-speaking browsers, English to everyone else.
+    // Every URL keeps the language its HTML is written in: "/" is English,
+    // "/es/" is Spanish, for visitors and search engines alike.
     var authored = (document.documentElement.getAttribute('lang') || 'en').toLowerCase().slice(0, 2);
-    // Only the root URL ("/") picks its language from the visitor. Every other URL keeps
-    // the language its HTML is written in, so /es/... is always Spanish for search
-    // engines and visitors alike.
-    LANG_LOCKED = !/^\/(index\.html)?$/.test(location.pathname) && (authored === 'es' || authored === 'en');
-    var guess = LANG_LOCKED ? authored : (saved || ((navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en'));
-
-    apply(guess);
-
-    Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]')).forEach(function (b) {
-      b.addEventListener('click', function () { apply(b.getAttribute('data-lang-btn')); });
-    });
+    if (authored !== 'es') authored = 'en';
+    LANG_LOCKED = true;
+    apply(authored);
+    offerOtherLanguage(authored);
   }
 
   window.I18N = { t: t, apply: apply, get lang() { return current; } };
