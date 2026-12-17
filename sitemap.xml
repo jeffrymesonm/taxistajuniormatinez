@@ -540,4 +540,100 @@
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://juniortransfertour.com/prices/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/prices/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/precios/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/precios/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/prices/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/precios/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/puerto-plata-airport-taxi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/puerto-plata-airport-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-aeropuerto-puerto-plata/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/taxi-aeropuerto-puerto-plata/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/puerto-plata-airport-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-aeropuerto-puerto-plata/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/about-junior/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/about-junior/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/sobre-junior/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/sobre-junior/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/about-junior/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/sobre-junior/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/santiago-airport-to-sosua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/santiago-airport-to-sosua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/aeropuerto-santiago-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/aeropuerto-santiago-sosua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/santiago-airport-to-sosua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/aeropuerto-santiago-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/santo-domingo-airport-to-sosua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/santo-domingo-airport-to-sosua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/aeropuerto-santo-domingo-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/aeropuerto-santo-domingo-sosua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/santo-domingo-airport-to-sosua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/aeropuerto-santo-domingo-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/sosua-hotels-villas-transfers/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/sosua-hotels-villas-transfers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/traslados-hoteles-villas-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/traslados-hoteles-villas-sosua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/sosua-hotels-villas-transfers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/traslados-hoteles-villas-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/casa-linda-sosua-taxi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/casa-linda-sosua-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-casa-linda-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/taxi-casa-linda-sosua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/casa-linda-sosua-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-casa-linda-sosua/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/sea-horse-ranch-taxi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/sea-horse-ranch-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-sea-horse-ranch/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/es/taxi-sea-horse-ranch/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/sea-horse-ranch-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-sea-horse-ranch/"/>
+  </url>
 </urlset>

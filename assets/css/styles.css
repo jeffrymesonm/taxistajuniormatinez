@@ -24,6 +24,8 @@
      design. Orange carries every action; nothing else competes with it. */
   --brand:      #FF3600;
   --brand-dark: #D62B00;
+  --brand-btn:  #E03000;   /* button fill: white label reaches 4.5:1 (AA); --brand alone gives 3.6:1 */
+  --brand-btn-hover: #C22700;
   --brand-lift: #FF6060;
   --brand-tint: #FFF8F6;   /* warm cream used for alternating section bands */
   --brand-wash: #FFE9E3;   /* icon chips, quiet fills */
@@ -220,7 +222,7 @@ p + p { margin-top: 1rem; }
 
 /* The badge inherits the pill's fill via currentColor, so each variant only
    has to set its own two colours. */
-.btn--brand { background: var(--brand); color: #fff; box-shadow: 0 6px 18px rgba(255,54,0,.28); }
+.btn--brand { background: var(--brand-btn); color: #fff; box-shadow: 0 6px 18px rgba(255,54,0,.28); }
 .btn--brand::after { color: var(--brand); }
 .btn--outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.45); }
 .btn--outline::after { color: #fff; }
@@ -231,7 +233,7 @@ p + p { margin-top: 1rem; }
 .btn--block::after { display: none; }
 
 @media (hover: hover) and (pointer: fine) {
-  .btn--brand:hover { background: var(--brand-dark); box-shadow: 0 10px 26px rgba(255,54,0,.34); }
+  .btn--brand:hover { background: var(--brand-btn-hover); box-shadow: 0 10px 26px rgba(255,54,0,.34); }
   .btn--brand:hover::after { color: var(--brand-dark); }
   .btn--outline:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.7); }
   /* The badge leans the way the arrow points. */

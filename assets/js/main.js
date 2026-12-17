@@ -477,10 +477,42 @@
     s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PQ2ZHD3X';
     document.head.appendChild(s);
   })();
+  /* Conversion events for GTM/GA4. No personal data: only what was clicked and
+     where. `whatsapp_click` keeps its original name; the rest are new. */
+  function track(name, extra) {
+    var ev = { event: name, page_path: location.pathname };
+    if (extra) for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) ev[k] = extra[k];
+    window.dataLayer.push(ev);
+  }
   document.addEventListener('click', function (e) {
-    var a = e.target.closest ? e.target.closest('a[data-wa]') : null;
-    if (a) window.dataLayer.push({ event: 'whatsapp_click', page_path: location.pathname });
+    if (!e.target.closest) return;
+    var wa = e.target.closest('a[href*="wa.me/"]');
+    if (wa) {
+      var place = wa.id === 'fareGo' ? 'fare_line' : wa.id === 'waFloat' ? 'floating_button'
+        : wa.closest('.post__cta, .cta') ? 'cta_band' : wa.closest('footer') ? 'footer'
+        : wa.closest('table') ? 'price_table' : 'page';
+      track('whatsapp_click', { cta_location: place });
+      if (wa.id === 'fareGo') {
+        var f = document.getElementById('fareFrom'), t = document.getElementById('fareTo');
+        track('booking_click', { route_from: f ? f.value : '', route_to: t ? t.value : '' });
+      }
+      return;
+    }
+    var tel = e.target.closest('a[href^="tel:"]');
+    if (tel) { track('phone_click', { cta_location: tel.closest('footer') ? 'footer' : 'page' }); return; }
+    var row = e.target.closest('.post__tablewrap a, table a');
+    if (row) track('price_table_click', { link_path: row.getAttribute('href') });
   });
+  document.addEventListener('change', function (e) {
+    var el = e.target;
+    if (el && (el.id === 'fareFrom' || el.id === 'fareTo')) {
+      var f = document.getElementById('fareFrom'), t = document.getElementById('fareTo');
+      track('route_select', { route_from: f ? f.value : '', route_to: t ? t.value : '' });
+    }
+  });
+  document.addEventListener('submit', function (e) {
+    if (e.target && e.target.id === 'quoteForm') track('quote_request', {});
+  }, true);
 
   /* Brand logo (SVG, recreated from the client's logo): header, footer, favicon */
 (function () {
@@ -506,6 +538,8 @@
       var foot = els[i].classList.contains('brand--foot');
       var s = foot ? svg.split(C).join('#fff') : svg;
       els[i].innerHTML = s.replace('<svg ', '<svg style="height:' + (foot ? 96 : 70) + 'px;width:auto;display:block" ');
+      // Accessible name starts with the visible wordmark (WCAG 2.5.3).
+      els[i].setAttribute('aria-label', 'Junior Martinez Transfer and Tours — ' + (document.documentElement.lang === 'es' ? 'inicio' : 'home'));
     }
     var ic = document.querySelector('link[rel="icon"]');
     if (ic) ic.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(icon));

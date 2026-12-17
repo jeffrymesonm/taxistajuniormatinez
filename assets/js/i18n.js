@@ -358,7 +358,8 @@
     Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]')).forEach(function (b) {
       var on = b.getAttribute('data-lang-btn') === current;
       b.classList.toggle('is-on', on);
-      b.setAttribute('aria-pressed', String(on));
+      if (b.tagName === 'A') { b.removeAttribute('aria-pressed'); if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }
+      else b.setAttribute('aria-pressed', String(on));
     });
 
     if (!LANG_LOCKED) { try { localStorage.setItem('jmt-lang', current); } catch (e) { /* private mode */ } }
