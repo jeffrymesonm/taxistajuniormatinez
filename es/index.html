@@ -136,6 +136,8 @@
          telefono. Vertical (9:16, casi la proporcion de un telefono) para viewports
          mas altos que anchos; 16:9 para los apaisados. -->
     <picture>
+      <source type="image/webp" media="(max-aspect-ratio: 1/1)" srcset="/assets/images/hero-mobile-480.webp 480w, /assets/images/hero-mobile.webp 860w" sizes="100vw" width="860" height="1530">
+      <source type="image/webp" srcset="/assets/images/hero.webp" width="899" height="506">
       <source media="(max-aspect-ratio: 1/1)" srcset="/assets/images/hero-mobile.jpg" width="860" height="1530">
       <img class="hero__photo" src="/assets/images/hero.jpg" alt="Minivan Toyota Sienna plateada de Junior Martinez Transfer estacionada en Sosúa, República Dominicana" width="899" height="506" loading="eager" fetchpriority="high" onerror="this.remove()">
     </picture>
@@ -197,12 +199,13 @@
           <span class="fare__stat-k" data-i18n="fare.price">Precio fijo</span>
           <span class="fare__stat-v" id="farePrice">US$30</span>
         </div>
-        <a class="btn btn--brand fare__go" id="fareGo">
+        <a class="btn btn--brand fare__go" id="fareGo" href="https://wa.me/18292991661?text=%C2%A1Hola%20Junior%20Martinez%21%20Quisiera%20un%20traslado%20desde%20Puerto%20Plata%20Airport%20%28POP%29%20hasta%20Sos%C3%BAa." target="_blank" rel="noopener">
           <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
           <span>Book this ride</span>
         </a>
       </div>
       <p class="fare__note" data-i18n="fare.note">Los precios son por vehículo para 1–6 personas, de día o de noche. Los tiempos son aproximados y dependen del tráfico. Envía tu número de vuelo y Junior te confirma el precio exacto por WhatsApp.</p>
+      <p class="fare__note fare__links"><a href="/es/precios/">Ver todas las tarifas</a> · <a href="/es/traslados-hoteles-villas-sosua/">Hoteles y villas de Sosúa</a> · <a href="/es/taxi-aeropuerto-puerto-plata/">Aeropuerto de Puerto Plata (POP)</a></p>
     </div>
 
     <ul class="hero__proof" data-anim="5">
@@ -452,6 +455,7 @@
         <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
         <span data-i18n="about.cta">Escríbele a Junior</span>
       </a>
+      <p class="about__more"><a class="link" href="/es/sobre-junior/">Conoce a Junior, tu chofer</a> · <a class="link" href="/es/resenas/">Reseñas de pasajeros</a></p>
     </div>
 
     <div class="reveal about__art">
@@ -497,6 +501,7 @@
         <h3 data-i18n="srv.3.h">Traslados a hoteles y villas</h3>
         <p data-i18n="srv.3.p">Puerta a puerta a todos los resorts y residenciales de la costa: Playa Dorada, Casa Linda, Sea Horse Ranch, Perla Marina, Bahía Príncipe, Riu Merengue, Celuisma y más.</p>
         <p class="card__rate" data-i18n-html="srv.3.r">Desde <b>US$10</b> · villas zona Sosúa</p>
+        <p class="card__more"><a class="link" href="/es/traslados-hoteles-villas-sosua/">Tarifas por hotel y villa</a></p>
         <a href="https://wa.me/18292991661?text=%C2%A1Hola%20Junior%21%20Necesito%20un%20traslado%20a%20hotel/villa.%20Mi%20alojamiento%20es%3A%20" class="link" data-wa="¡Hola Junior! Necesito un traslado a hotel/villa. Mi alojamiento es: " data-wa-en="Hi Junior! I need a hotel/villa transfer. My accommodation is: " target="_blank" rel="noopener"><span data-i18n="srv.3.a">Reservar traslado a hotel</span> <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
       </article>
 
@@ -892,7 +897,6 @@
 
   <div class="wrap foot__bar">
     <p>© <span id="year">2026</span> Junior Martinez Transfer. <span data-i18n="ft.rights">Todos los derechos reservados.</span></p>
-    <p class="foot__kw">Taxi Sosúa · Airport Transfer Puerto Plata · POP Airport Taxi · Taxi Cabarete · Private Driver Dominican Republic</p>
   </div>
 </footer>
 
@@ -908,6 +912,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TaxiService",
+  "@id": "https://juniortransfertour.com/#business",
   "name": "Junior Martinez Transfer",
   "description": "Private taxi and airport transfer service in Sosúa, Dominican Republic. Fixed-price transfers to and from Puerto Plata International Airport (POP), Cabarete, Puerto Plata and the whole North Coast.",
   "url": "https://juniortransfertour.com/",
@@ -917,24 +922,17 @@
   "currenciesAccepted": "USD, DOP",
   "paymentAccepted": "Cash, Bank transfer",
   "image": "https://juniortransfertour.com/assets/images/og-cover.jpg",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "Junior Martinez Transfer",
-    "telephone": "+1-829-299-1661",
-    "priceRange": "$$",
-    "image": "https://juniortransfertour.com/assets/images/og-cover.jpg",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Sosúa",
-      "addressRegion": "Puerto Plata",
-      "addressCountry": "DO"
-    },
-    "geo": { "@type": "GeoCoordinates", "latitude": 19.7536, "longitude": -70.5186 },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "00:00", "closes": "23:59"
-    }
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sosúa",
+    "addressRegion": "Puerto Plata",
+    "addressCountry": "DO"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 19.7536, "longitude": -70.5186 },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00", "closes": "23:59"
   },
   "areaServed": [
     { "@type": "City", "name": "Sosúa" },

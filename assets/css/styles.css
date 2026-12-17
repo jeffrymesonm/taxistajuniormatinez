@@ -1100,3 +1100,7 @@ blockquote.about__quote p {
   width: 44px; height: 44px; margin: -.55rem -.4rem -.55rem 0; border: 0; border-radius: 50%;
   background: transparent; color: #fff; font-size: 1.3rem; line-height: 1; cursor: pointer;
 }
+
+/* Small link rows added under the fare line, the About block and service cards. */
+.fare__links a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.about__more, .card__more { margin-top: .9rem; font-size: .95rem; }
