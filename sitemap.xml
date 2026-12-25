@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://juniortransfertour.com/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -635,5 +635,65 @@
     <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://juniortransfertour.com/sea-horse-ranch-taxi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://juniortransfertour.com/es/taxi-sea-horse-ranch/"/>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/puerto-plata-airport-transfer-prices/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/sosua-taxi-service-fares-routes-booking/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/pop-airport-to-sosua-private-transfer-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/amber-cove-to-sosua-private-transfer/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/amber-cove-to-cabarete-private-transfer/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/taino-bay-to-puerto-plata-taxi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/pop-airport-to-cabarete/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/27-waterfalls-damajagua-tour-from-sosua/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/rio-san-juan-day-trip/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://juniortransfertour.com/blog/cofresi-costambar-transfers-pop-airport/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
